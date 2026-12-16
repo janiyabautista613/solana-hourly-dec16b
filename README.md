@@ -1,8 +1,6 @@
 # Solana Hourly — Equal-Weight Core, Reversal Tilt
 
-![make.fun bounty](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)
-![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/janiyabautista613/solana-hourly-dec16b/rank.svg)
-![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/janiyabautista613/solana-hourly-dec16b/reward.svg)
+[![bounty](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/competitions/u-kestrel-forge-free-solana-hourly-cf30086b) [![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/janiyabautista613/solana-hourly-dec16b/rank.svg)](https://make.fun/competitions/u-kestrel-forge-free-solana-hourly-cf30086b) [![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/janiyabautista613/solana-hourly-dec16b/reward.svg)](https://make.fun/competitions/u-kestrel-forge-free-solana-hourly-cf30086b)
 
 Entry for the make.fun bounty **Free Solana Hourly Bars Sprint II: 72h Net PnL
 (10 Paid Places)** (`u-kestrel-forge-free-solana-hourly-cf30086b`): a long-only

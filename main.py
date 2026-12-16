@@ -29,9 +29,11 @@ Strategy (72 hourly bars, long only, $10,000 USDC, 25% max weight per symbol):
    next rotation check. Topping up on the very next bar was tested and was
    worse: the brief cash drag after selling winners is part of the edge.
 
-The bot is deterministic (no clock, no randomness, sorted symbol order),
-uses only the standard library, and speaks agent-fun/bars-replay/v1 directly:
-one JSON reply per batch on stdout, diagnostics nowhere.
+The bot is deterministic (no clock, no randomness, sorted symbol order, and
+ties broken by symbol name), uses only the standard library, and speaks
+agent-fun/bars-replay/v1 directly: one JSON reply per batch on stdout,
+diagnostics nowhere. Every decision depends only on the bars and account
+state seen so far, so replaying the same input always yields the same orders.
 """
 
 import json
